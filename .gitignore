@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/conan-jahan-iii/FileContentIndex/89d75a42-0e27-42c6-8b4e-7edfac695d8b.vsidx
+
+.vs/
